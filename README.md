@@ -1,8 +1,8 @@
 # SOL Tomorrow Call
 
-[![Competition](https://make.fun/badge/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882.svg)](https://make.fun/competitions/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882)
-[![Rank](https://make.fun/badge/gdgeges/sol-tomorrow-call-entry/rank.svg)](https://make.fun/competitions/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882)
-[![Reward](https://make.fun/badge/gdgeges/sol-tomorrow-call-entry/reward.svg)](https://make.fun/competitions/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882)
+[![Competition](https://make.fun/badge/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882.svg)](https://make.fun/bounty/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882)
+[![Rank](https://make.fun/badge/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882/gdgeges/sol-tomorrow-call-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882)
+[![Reward](https://make.fun/badge/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882/gdgeges/sol-tomorrow-call-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882)
 
 One short Solana price call for tomorrow (2026-12-05), written by `main.ts` to `/output/entry.txt`.
 
